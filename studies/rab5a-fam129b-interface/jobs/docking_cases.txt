@@ -1,0 +1,8 @@
+gtp_seed-2_sample-4
+gtp_seed-3_sample-3
+gtp_seed-4_sample-3
+gtp_seed-5_sample-2
+gdp_seed-2_sample-2
+gdp_seed-3_sample-3
+gdp_seed-4_sample-4
+gdp_seed-5_sample-0

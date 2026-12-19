@@ -1,0 +1,1047 @@
+{
+  "hb": {
+    "method": {
+      "contacts": "Heavy atom distance <=4 A, mean heavy-atom pLDDT >=50 both residues. A contact recurs within a seed if present in at least 3 of its 5 samples.",
+      "baseline": "Seed 1 GTP baseline contacts present in all 5 samples within 4 A.",
+      "geometry": "For each seed's top-ranked model, fit confident RAB5A CA positions to the seed 1 top GTP model; compute HB CA RMSD after this fit."
+    },
+    "baseline_core_pairs": [
+      19,
+      6
+    ],
+    "gtp_core_pairs_all_4_seeds": [
+      20,
+      7
+    ],
+    "baseline_core_pairs_held_in_all_4_new_gtp_seeds": [
+      18,
+      5
+    ],
+    "gtp_core_pairs_absent_as_recurring_contacts_in_all_gdp_seeds": [
+      20,
+      6
+    ],
+    "representative_contacts": [
+      {
+        "pair": "M228\u2013L85",
+        "hits_by_seed_4A": {
+          "gtp": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "gdp": [
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        "GTP_core": true,
+        "GDP_recurring_in_any_seed": false
+      },
+      {
+        "pair": "C230\u2013S84",
+        "hits_by_seed_4A": {
+          "gtp": [
+            5,
+            5,
+            5,
+            5
+          ]
+        },
+        "GTP_core": true,
+        "GDP_recurring_in_any_seed": false
+      },
+      {
+        "pair": "Y276\u2013E80",
+        "hits_by_seed_4A": {
+          "gtp": [
+            5,
+            5,
+            5,
+            5
+          ]
+        },
+        "GTP_core": true,
+        "GDP_recurring_in_any_seed": false
+      },
+      {
+        "pair": "P399\u2013Q94",
+        "hits_by_seed_4A": {
+          "gtp": [
+            5,
+            5,
+            5,
+            5
+          ]
+        },
+        "GTP_core": true,
+        "GDP_recurring_in_any_seed": false
+      },
+      {
+        "pair": "Q403\u2013E72",
+        "hits_by_seed_4A": {
+          "gtp": [
+            5,
+            3,
+            5,
+            4
+          ],
+          "gdp": [
+            2,
+            0,
+            3,
+            0
+          ]
+        },
+        "GTP_core": true,
+        "GDP_recurring_in_any_seed": true
+      },
+      {
+        "pair": "Q431\u2013M88",
+        "hits_by_seed_4A": {
+          "gtp": [
+            5,
+            4,
+            4,
+            5
+          ]
+        },
+        "GTP_core": true,
+        "GDP_recurring_in_any_seed": false
+      }
+    ]
+  },
+  "top_hb_iptm": {
+    "gtp": [
+      0.64,
+      0.58,
+      0.59,
+      0.61
+    ],
+    "gdp": [
+      0.21,
+      0.19,
+      0.28,
+      0.26
+    ]
+  },
+  "evoef": {
+    "M228A": {
+      "delta_binding": {
+        "min": 1.15,
+        "max": 1.29,
+        "median": 1.285
+      },
+      "delta_hb_stability": {
+        "min": 0.94,
+        "max": 1.21,
+        "median": 1.185
+      }
+    },
+    "Y276A": {
+      "delta_binding": {
+        "min": 0.78,
+        "max": 2.06,
+        "median": 1.895
+      },
+      "delta_hb_stability": {
+        "min": 1.24,
+        "max": 1.36,
+        "median": 1.295
+      }
+    },
+    "Q311A": {
+      "delta_binding": {
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "delta_hb_stability": {
+        "min": 0.0,
+        "max": 0.13,
+        "median": 0.06
+      }
+    }
+  },
+  "pockets": {
+    "fam129b": {
+      "pocket_id_by_seed": {
+        "2": 29,
+        "3": 17,
+        "4": 12,
+        "5": 22
+      },
+      "volume": [
+        283.4377,
+        307.3383,
+        277.9034,
+        245.7188
+      ],
+      "drug_score": [
+        0.0166,
+        0.0185,
+        0.0112,
+        0.0099
+      ],
+      "partner_sphere_overlap": [
+        0.9565,
+        0.3636,
+        0.381,
+        0.3636
+      ],
+      "GTP_sphere_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mg_sphere_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "persistently_lining_residues": [
+        226,
+        228,
+        239,
+        242,
+        243,
+        272,
+        273,
+        276
+      ],
+      "min_gtp_distance_range_A": [
+        9.998,
+        10.213
+      ],
+      "anchor_distances": {
+        "2": {
+          "228": 3.44,
+          "276": 3.4
+        },
+        "3": {
+          "228": 3.45,
+          "276": 3.43
+        },
+        "4": {
+          "228": 3.46,
+          "276": 3.41
+        },
+        "5": {
+          "228": 3.46,
+          "276": 3.41
+        }
+      },
+      "max_center_drift_A": 1.563,
+      "median_lining_ca_plddt": 90.9225,
+      "known_Rabaptin5_lining_overlap": null,
+      "full_length_hb_overlays": [
+        {
+          "pocket_seed": 2,
+          "full_length_sample": "seed-1_sample-0",
+          "hb_aligned_residues": 323,
+          "hb_alignment_rmsd_A": 0.832,
+          "closest_non_HB_atom_to_sphere_A": 0.357,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 2,
+          "full_length_sample": "seed-1_sample-1",
+          "hb_aligned_residues": 321,
+          "hb_alignment_rmsd_A": 0.876,
+          "closest_non_HB_atom_to_sphere_A": 0.249,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 2,
+          "full_length_sample": "seed-1_sample-2",
+          "hb_aligned_residues": 322,
+          "hb_alignment_rmsd_A": 0.929,
+          "closest_non_HB_atom_to_sphere_A": 0.128,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 2,
+          "full_length_sample": "seed-1_sample-3",
+          "hb_aligned_residues": 321,
+          "hb_alignment_rmsd_A": 0.841,
+          "closest_non_HB_atom_to_sphere_A": 0.198,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 2,
+          "full_length_sample": "seed-1_sample-4",
+          "hb_aligned_residues": 321,
+          "hb_alignment_rmsd_A": 0.757,
+          "closest_non_HB_atom_to_sphere_A": 0.33,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 3,
+          "full_length_sample": "seed-1_sample-0",
+          "hb_aligned_residues": 317,
+          "hb_alignment_rmsd_A": 2.009,
+          "closest_non_HB_atom_to_sphere_A": 1.031,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            166
+          ]
+        },
+        {
+          "pocket_seed": 3,
+          "full_length_sample": "seed-1_sample-1",
+          "hb_aligned_residues": 315,
+          "hb_alignment_rmsd_A": 2.189,
+          "closest_non_HB_atom_to_sphere_A": 0.896,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            165,
+            166
+          ]
+        },
+        {
+          "pocket_seed": 3,
+          "full_length_sample": "seed-1_sample-2",
+          "hb_aligned_residues": 316,
+          "hb_alignment_rmsd_A": 2.216,
+          "closest_non_HB_atom_to_sphere_A": 1.076,
+          "fraction_spheres_overlapping_non_HB": 0.9545,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 0.9545,
+          "non_HB_residues_overlapping": [
+            166
+          ]
+        },
+        {
+          "pocket_seed": 3,
+          "full_length_sample": "seed-1_sample-3",
+          "hb_aligned_residues": 315,
+          "hb_alignment_rmsd_A": 2.167,
+          "closest_non_HB_atom_to_sphere_A": 0.919,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            166
+          ]
+        },
+        {
+          "pocket_seed": 3,
+          "full_length_sample": "seed-1_sample-4",
+          "hb_aligned_residues": 315,
+          "hb_alignment_rmsd_A": 2.024,
+          "closest_non_HB_atom_to_sphere_A": 0.811,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 4,
+          "full_length_sample": "seed-1_sample-0",
+          "hb_aligned_residues": 318,
+          "hb_alignment_rmsd_A": 1.596,
+          "closest_non_HB_atom_to_sphere_A": 0.786,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 4,
+          "full_length_sample": "seed-1_sample-1",
+          "hb_aligned_residues": 316,
+          "hb_alignment_rmsd_A": 1.795,
+          "closest_non_HB_atom_to_sphere_A": 0.691,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 4,
+          "full_length_sample": "seed-1_sample-2",
+          "hb_aligned_residues": 317,
+          "hb_alignment_rmsd_A": 1.809,
+          "closest_non_HB_atom_to_sphere_A": 0.915,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 4,
+          "full_length_sample": "seed-1_sample-3",
+          "hb_aligned_residues": 316,
+          "hb_alignment_rmsd_A": 1.766,
+          "closest_non_HB_atom_to_sphere_A": 0.723,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 4,
+          "full_length_sample": "seed-1_sample-4",
+          "hb_aligned_residues": 316,
+          "hb_alignment_rmsd_A": 1.621,
+          "closest_non_HB_atom_to_sphere_A": 0.591,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 5,
+          "full_length_sample": "seed-1_sample-0",
+          "hb_aligned_residues": 321,
+          "hb_alignment_rmsd_A": 0.845,
+          "closest_non_HB_atom_to_sphere_A": 0.544,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 5,
+          "full_length_sample": "seed-1_sample-1",
+          "hb_aligned_residues": 319,
+          "hb_alignment_rmsd_A": 0.967,
+          "closest_non_HB_atom_to_sphere_A": 0.368,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 5,
+          "full_length_sample": "seed-1_sample-2",
+          "hb_aligned_residues": 320,
+          "hb_alignment_rmsd_A": 1.016,
+          "closest_non_HB_atom_to_sphere_A": 0.326,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 5,
+          "full_length_sample": "seed-1_sample-3",
+          "hb_aligned_residues": 319,
+          "hb_alignment_rmsd_A": 0.936,
+          "closest_non_HB_atom_to_sphere_A": 0.357,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 5,
+          "full_length_sample": "seed-1_sample-4",
+          "hb_aligned_residues": 319,
+          "hb_alignment_rmsd_A": 0.829,
+          "closest_non_HB_atom_to_sphere_A": 0.466,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "fraction_spheres_overlapping_non_HB_atom_plddt_70": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        }
+      ],
+      "full_length_pocket_local_overlays": [
+        {
+          "pocket_seed": 2,
+          "full_length_sample": "seed-1_sample-0",
+          "lining_ca_alignment_rmsd_A": 0.24,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 2,
+          "full_length_sample": "seed-1_sample-1",
+          "lining_ca_alignment_rmsd_A": 0.258,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 2,
+          "full_length_sample": "seed-1_sample-2",
+          "lining_ca_alignment_rmsd_A": 0.249,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 2,
+          "full_length_sample": "seed-1_sample-3",
+          "lining_ca_alignment_rmsd_A": 0.245,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 2,
+          "full_length_sample": "seed-1_sample-4",
+          "lining_ca_alignment_rmsd_A": 0.254,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 3,
+          "full_length_sample": "seed-1_sample-0",
+          "lining_ca_alignment_rmsd_A": 0.208,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 3,
+          "full_length_sample": "seed-1_sample-1",
+          "lining_ca_alignment_rmsd_A": 0.217,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 3,
+          "full_length_sample": "seed-1_sample-2",
+          "lining_ca_alignment_rmsd_A": 0.214,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 3,
+          "full_length_sample": "seed-1_sample-3",
+          "lining_ca_alignment_rmsd_A": 0.206,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 3,
+          "full_length_sample": "seed-1_sample-4",
+          "lining_ca_alignment_rmsd_A": 0.216,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 4,
+          "full_length_sample": "seed-1_sample-0",
+          "lining_ca_alignment_rmsd_A": 0.185,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 4,
+          "full_length_sample": "seed-1_sample-1",
+          "lining_ca_alignment_rmsd_A": 0.188,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 4,
+          "full_length_sample": "seed-1_sample-2",
+          "lining_ca_alignment_rmsd_A": 0.178,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 4,
+          "full_length_sample": "seed-1_sample-3",
+          "lining_ca_alignment_rmsd_A": 0.172,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 4,
+          "full_length_sample": "seed-1_sample-4",
+          "lining_ca_alignment_rmsd_A": 0.18,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 5,
+          "full_length_sample": "seed-1_sample-0",
+          "lining_ca_alignment_rmsd_A": 0.274,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 5,
+          "full_length_sample": "seed-1_sample-1",
+          "lining_ca_alignment_rmsd_A": 0.268,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 5,
+          "full_length_sample": "seed-1_sample-2",
+          "lining_ca_alignment_rmsd_A": 0.27,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 5,
+          "full_length_sample": "seed-1_sample-3",
+          "lining_ca_alignment_rmsd_A": 0.246,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "pocket_seed": 5,
+          "full_length_sample": "seed-1_sample-4",
+          "lining_ca_alignment_rmsd_A": 0.261,
+          "fraction_spheres_overlapping_non_HB": 1.0,
+          "non_HB_residues_overlapping": [
+            164,
+            165,
+            166,
+            167
+          ]
+        }
+      ],
+      "full_length_164_167_pocket_pae": [
+        {
+          "full_length_sample": "seed-1_sample-0",
+          "segment_aligned_to_pocket_median_PAE_A": 1.3,
+          "pocket_aligned_to_segment_median_PAE_A": 1.3
+        },
+        {
+          "full_length_sample": "seed-1_sample-1",
+          "segment_aligned_to_pocket_median_PAE_A": 1.3,
+          "pocket_aligned_to_segment_median_PAE_A": 1.3
+        },
+        {
+          "full_length_sample": "seed-1_sample-2",
+          "segment_aligned_to_pocket_median_PAE_A": 1.3,
+          "pocket_aligned_to_segment_median_PAE_A": 1.3
+        },
+        {
+          "full_length_sample": "seed-1_sample-3",
+          "segment_aligned_to_pocket_median_PAE_A": 1.3,
+          "pocket_aligned_to_segment_median_PAE_A": 1.3
+        },
+        {
+          "full_length_sample": "seed-1_sample-4",
+          "segment_aligned_to_pocket_median_PAE_A": 1.3,
+          "pocket_aligned_to_segment_median_PAE_A": 1.3
+        }
+      ]
+    },
+    "rab5a": {
+      "pocket_id_by_seed": {
+        "2": 6,
+        "3": 2,
+        "4": 3,
+        "5": 2
+      },
+      "volume": [
+        411.2478,
+        230.3421,
+        309.7507,
+        389.1598
+      ],
+      "drug_score": [
+        0.0098,
+        0.4364,
+        0.0656,
+        0.0087
+      ],
+      "partner_sphere_overlap": [
+        0.075,
+        0.0,
+        0.0,
+        0.0286
+      ],
+      "GTP_sphere_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mg_sphere_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "persistently_lining_residues": [
+        28,
+        78,
+        80,
+        83,
+        110,
+        113,
+        114
+      ],
+      "min_gtp_distance_range_A": [
+        7.916,
+        8.43
+      ],
+      "anchor_distances": {
+        "2": {
+          "80": 3.48,
+          "85": 7.72
+        },
+        "3": {
+          "80": 3.41,
+          "85": 8.24
+        },
+        "4": {
+          "80": 3.45,
+          "85": 8.18
+        },
+        "5": {
+          "80": 3.41,
+          "85": 9.18
+        }
+      },
+      "max_center_drift_A": 1.392,
+      "median_lining_ca_plddt": 95.325,
+      "known_Rabaptin5_lining_overlap": [],
+      "full_length_hb_overlays": []
+    }
+  },
+  "overlaps": [
+    1369,
+    1369,
+    1364,
+    1406,
+    1341,
+    1396,
+    1322,
+    1409,
+    1366,
+    1410,
+    1321,
+    1402,
+    1307,
+    1416,
+    1334,
+    1454,
+    1329,
+    1426,
+    1338,
+    1456,
+    1352,
+    1498,
+    1361,
+    1508,
+    1382,
+    1541,
+    1366,
+    1528,
+    1373,
+    1484,
+    1353,
+    1404,
+    1288,
+    1399,
+    1307,
+    1405,
+    1294,
+    1390,
+    1310,
+    1414
+  ],
+  "crystal": {
+    "1Z0K": {
+      "best_recall": 0.9523809523809523,
+      "rank": 1,
+      "rmsd": 1.9005460053214165,
+      "hit": [
+        1,
+        3,
+        9,
+        10,
+        35
+      ],
+      "evo_top10": [
+        1,
+        3,
+        9,
+        10
+      ]
+    },
+    "1ZBD": {
+      "best_recall": 0.8666666666666667,
+      "rank": 1,
+      "rmsd": 1.3605177375265247,
+      "hit": [
+        1,
+        6
+      ],
+      "evo_top10": [
+        1
+      ]
+    },
+    "2G77": {
+      "best_recall": 0.9615384615384616,
+      "rank": 1,
+      "rmsd": 1.4422492689397437,
+      "hit": [
+        1,
+        97
+      ],
+      "evo_top10": [
+        1
+      ]
+    },
+    "3CPH": {
+      "best_recall": 0.8,
+      "rank": 1,
+      "rmsd": 1.7596778357740048,
+      "hit": [
+        1
+      ],
+      "evo_top10": [
+        1
+      ]
+    },
+    "4Q9U": {
+      "best_recall": 0.8690476190476191,
+      "rank": 1,
+      "rmsd": 1.1801510870372887,
+      "hit": [
+        1,
+        7
+      ],
+      "evo_top10": [
+        1
+      ]
+    },
+    "4Q9U_swap": {
+      "best_recall": 0.20238095238095238,
+      "rank": 49,
+      "rmsd": 11.283576745716342,
+      "hit": [],
+      "evo_top10": []
+    },
+    "1TU3_swap": {
+      "best_recall": 0.18604651162790697,
+      "rank": 100,
+      "rmsd": 16.549972166317453,
+      "hit": [],
+      "evo_top10": []
+    }
+  },
+  "rank_extension": {
+    "4Q9U_swap": {
+      "best": 0.23809523809523808,
+      "rank": 705,
+      "rmsd": 9.383340783614218,
+      "hits": 0,
+      "anyref": 162,
+      "anypair": 8,
+      "maxpairs": 1,
+      "ends": 0
+    },
+    "1TU3_swap": {
+      "best": 0.18604651162790697,
+      "rank": 100,
+      "rmsd": 16.549972166317453,
+      "hits": 0,
+      "anyref": 96,
+      "anypair": 0,
+      "maxpairs": 0,
+      "ends": 1000
+    }
+  },
+  "thresholds": {
+    "gtp": {
+      "4_50": 60,
+      "4_70": 60,
+      "4_80": 0,
+      "4.5_50": 62,
+      "4.5_70": 62,
+      "4.5_80": 0,
+      "5_50": 63,
+      "5_70": 63,
+      "5_80": 0,
+      "5.5_50": 63,
+      "5.5_70": 63,
+      "5.5_80": 0,
+      "6_50": 63,
+      "6_70": 63,
+      "6_80": 0
+    },
+    "gdp": {
+      "4_50": 66,
+      "4_70": 0,
+      "4_80": 0,
+      "4.5_50": 69,
+      "4.5_70": 0,
+      "4.5_80": 0,
+      "5_50": 70,
+      "5_70": 0,
+      "5_80": 0,
+      "5.5_50": 70,
+      "5.5_70": 0,
+      "5.5_80": 0,
+      "6_50": 70,
+      "6_70": 0,
+      "6_80": 0
+    }
+  }
+}

@@ -1,0 +1,40 @@
+#!/bin/bash
+#SBATCH --account=faculty
+#SBATCH --partition=learning-gpu
+#SBATCH --gres=gpu:l20:1
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=10
+#SBATCH --mem=48G
+
+set -euo pipefail
+umask 077
+case "$1" in
+  m228a_gtp|y276a_gtp|q431a_gtp|q403a_gtp|q403a_gdp|q311a_gtp) variant=$1 ;;
+  *) printf 'Unknown variant: %s\n' "$1" >&2; exit 2 ;;
+esac
+
+run_dir=$PWD
+app=/opt/apps/community/alphafold3
+output_dir=$run_dir/output/$variant
+mkdir -p "$output_dir" "$run_dir/tmp/$variant" "$run_dir/cache"
+export APPTAINER_TMPDIR="$run_dir/tmp/$variant"
+export APPTAINER_CACHEDIR="$run_dir/cache"
+
+date -Is
+singularity exec --nv \
+  --bind "$run_dir/inputs:/root/af_input:ro" \
+  --bind "$output_dir:/root/af_output" \
+  --bind "$app/AF3_models:/root/models:ro" \
+  --bind "$app/AF3_databases:/root/public_databases:ro" \
+  --bind "$app/AF3_Programs/alphafold3:/root/AF3:ro" \
+  "$app/AF3_v3.0.1.sif" \
+  python /root/AF3/run_alphafold.py \
+  --flash_attention_implementation=xla \
+  --json_path="/root/af_input/$variant.json" \
+  --model_dir=/root/models \
+  --db_dir=/root/public_databases \
+  --output_dir=/root/af_output \
+  --run_data_pipeline=false \
+  --run_inference=true
+date -Is
